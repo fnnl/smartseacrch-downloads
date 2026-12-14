@@ -1,21 +1,29 @@
 # SmartSeacrch — Windows-Download
 
-Stabiler Installer-Name, ohne Versionsnummer im Dateinamen. Kein Git, kein Node.js auf dem Zielrechner.
+Stabile Dateinamen, ohne Versionsnummer. Kein Git, kein Node.js, kein GitHub-Konto auf dem Zielrechner.
 
-## SmartSeacrch-Setup.exe (v0.1.6, Vorlagen ausfüllen)
+Gebaut aus [fnnl/smartseacrch](https://github.com/fnnl/smartseacrch) `main` (`12a98bb`, Updater lädt von diesem Repo).
 
-Die Datei liegt in diesem Repo als **Git LFS**-Objekt (~97 MB). Normale Git-Blobs würden GitHubs 100‑MB-Grenze überschreiten.
+Die Dateien liegen hier als **Git LFS**. GitHub liefert den echten Inhalt über die Raw-Links, nicht den LFS-Pointer.
 
-Gebaut aus [fnnl/smartseacrch](https://github.com/fnnl/smartseacrch) `main` (`f1bf497`, Merge „Vorlagen ausfüllen“).
+## SmartSeacrch-Setup.exe
 
-**Direkter Download (GitHub liefert den LFS-Inhalt):**  
+**Direkter Download:**  
 https://github.com/fnnl/smartseacrch-downloads/raw/main/SmartSeacrch-Setup.exe
-
-Alternativ: auf GitHub die Datei `SmartSeacrch-Setup.exe` öffnen → **Download**.
 
 - NSIS-Installer für Windows (64 Bit)
 - Startmenü- und Desktop-Verknüpfung
 - Unterlagen bleiben lokal (`%APPDATA%\smartseacrch\data\`)
-- Bei der Windows-Warnung: **Weitere Informationen** → **Trotzdem ausführen** (nicht signiert)
 
-Quellcode und Updates: https://github.com/fnnl/smartseacrch
+## SmartSeacrch-Portable.exe
+
+**Direkter Download:**  
+https://github.com/fnnl/smartseacrch-downloads/raw/main/SmartSeacrch-Portable.exe
+
+Eine Datei kopieren und doppelklicken. Optional `SmartSeacrch-Daten` daneben legen.
+
+Bei der Windows-Warnung: **Weitere Informationen** → **Trotzdem ausführen** (nicht signiert).
+
+In der App: Zahnrad → **Jetzt aktualisieren**. Ein Klick lädt die passende Datei von den Links oben.
+
+Quellcode: https://github.com/fnnl/smartseacrch
