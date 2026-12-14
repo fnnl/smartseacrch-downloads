@@ -2,7 +2,7 @@
 
 Stabile Dateinamen, ohne Versionsnummer. Kein Git, kein Node.js, kein GitHub-Konto auf dem Zielrechner.
 
-Gebaut aus [fnnl/smartseacrch](https://github.com/fnnl/smartseacrch) `main` (`12a98bb`, Updater lädt von diesem Repo).
+Gebaut aus [fnnl/smartseacrch](https://github.com/fnnl/smartseacrch) `main` (`0dddb8a`). Der Updater und die Startprüfung laden von diesem Repo. `SmartSeacrch-update.json` nennt den Commit und die SHA-256 der beiden Pakete.
 
 Die Dateien liegen hier als **Git LFS**. GitHub liefert den echten Inhalt über die Raw-Links, nicht den LFS-Pointer.
 
@@ -24,6 +24,6 @@ Eine Datei kopieren und doppelklicken. Optional `SmartSeacrch-Daten` daneben leg
 
 Bei der Windows-Warnung: **Weitere Informationen** → **Trotzdem ausführen** (nicht signiert).
 
-In der App: Zahnrad → **Jetzt aktualisieren**. Ein Klick lädt die passende Datei von den Links oben.
+Beim Start prüft die App dieses Paket und fragt auf Deutsch, ob jetzt aktualisiert werden soll. In der App: Zahnrad → **Jetzt aktualisieren**. Ein Klick lädt die passende Datei von den Links oben.
 
 Quellcode: https://github.com/fnnl/smartseacrch
